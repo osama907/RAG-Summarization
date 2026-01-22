@@ -1,0 +1,13 @@
+/* frontend/styles.css */
+body {
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+}
+input[type="file"],
+input[type="text"] {
+  margin: 10px;
+}
+button {
+  margin: 5px;
+}
